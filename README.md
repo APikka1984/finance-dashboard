@@ -7,7 +7,23 @@ This project demonstrates strong frontend fundamentals including UI design, stat
 
 ## 🚀 Live Demo
 
-*( )*
+👉 [Live Demo](https://finance-dashboards.vercel.app/)
+
+---
+
+## 📸 Screenshots
+
+### 🏠 Dashboard
+
+![Dashboard](./screenshots/dashboard.png)
+
+### 💳 Transactions
+
+![Transactions](./screenshots/transactions.png)
+
+### 👑 Admin Actions (Edit/Delete)
+
+![Admin](./screenshots/admin.png)
 
 ---
 
@@ -76,7 +92,7 @@ src/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/finance-dashboard.git
+git clone https://github.com/APikka1984/finance-dashboard.git
 
 # Navigate into project
 cd finance-dashboard
@@ -117,5 +133,5 @@ npm run dev
 **Anuj Kumar**
 Frontend Developer | React | AI/ML Enthusiast
 
----
 
+ 
